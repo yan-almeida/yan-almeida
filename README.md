@@ -1,10 +1,10 @@
 # Hi, I'm Yan 👋
 
-Backend engineer in **fintech** at **Mottu**, working on Pix payments, credit and cashback
-for people who rent motorcycles to make a living. I build the products and the
-shared platform behind them: SDKs, lint rules and templates used by other NestJS teams.
+Backend engineer in **fintech** — payments (Pix) and credit/lending at scale.
+I build the products and the shared platform behind them: SDKs, lint rules and
+templates used by other NestJS teams.
 
-- 🔭 Now: Mottu Pay, asset-based credit offers, and the NestJS platform our services run on
+- 🔭 Currently in **fintech** — payment & credit platforms, and the NestJS foundation they run on
 - 🧱 Clean Architecture, event-driven messaging (GCP Pub/Sub, RabbitMQ), BFFs
 - 🤖 AI-assisted development where lint and CI enforce the standards, not just a document
 - 💬 Ask me about NestJS, system design, BFF patterns and messaging
@@ -12,44 +12,29 @@ shared platform behind them: SDKs, lint rules and templates used by other NestJS
 
 ---
 
-## 🚀 What we build in my squad
-
-**Credit / Fintech at Mottu**
-
-- **Mottu Pay** — customers pay with Pix in the app and settle it with their rental installments. Covers eligibility, limits, fees and the payment lifecycle.
-- **Asset-based credit and offers** — an offer engine for credit, cashback and plan changes: eligibility rules, the in-app journey, digital contracts and the Pix payout.
-- **Unified credit limit** — one service that answers how much credit a customer has available across products.
-- **Mottu Cash** — cashback points that customers use on their rental.
-- **Payments data** — BigQuery/Dataform models for bank statements and Pix reconciliation.
-
 ## 🧩 What I lead
 
-- **Shared NestJS SDK (`base-bff-sdk`)** — took it to 1.0: one response contract, on-demand service loading, safer logging, and CI checks that replaced manual review of conventions. It also starts faster and ships smaller.
+- **Shared NestJS SDK** — took it to 1.0: one response contract, on-demand service loading, safer logging, and CI checks that replaced manual review of conventions. It also starts faster and ships smaller.
 - **Engineering standards as code** — shared lint rules, service templates and library patterns, so a machine catches the mistake before a reviewer has to.
 - **Platform upgrades** — NestJS 12 migration, feature flags evaluated locally, structured logging and tracing.
 - **AI-ready repositories** — reusable agent skills and repo context that let coding agents follow the same rules as the team.
 
 ## 🌍 Open source
 
-Fixes merged upstream, mostly for problems found in production or during upgrades:
-
-- [redis/node-redis#3608](https://github.com/redis/node-redis/pull/3608) — reconnect after a reply the decoder cannot parse
-- [nestjs/cache-manager#1228](https://github.com/nestjs/cache-manager/pull/1228) — recognize Keyv 6 instances passed in stores
-- [jaredwray/keyv#2308](https://github.com/jaredwray/keyv/pull/2308) — warn about a removed Redis option
-- [oxc-project/oxc#27978](https://github.com/oxc-project/oxc/pull/27978) — keep type assertions in the `arrow-body-style` autofix
-- [rusty-teams](https://github.com/danieldaeschle/rusty-teams/pulls?q=is%3Apr+author%3Ayan-almeida+is%3Amerged) — regular contributor to a native Microsoft Teams client in Rust
+Contributor to [node-redis](https://github.com/redis/node-redis), [NestJS cache-manager](https://github.com/nestjs/cache-manager), [Keyv](https://github.com/jaredwray/keyv), [oxc](https://github.com/oxc-project/oxc) and [rusty-teams](https://github.com/danieldaeschle/rusty-teams).
 
 ---
 
-## 🧭 Previously
+## 🧭 Experience Highlights
 
-**Mottu — Delivery**
+**Mottu**
 
+- **Fintech / Customer LTV (current)** — growing customer lifetime value through new plan offers and cashback for good customers (current-plan extension + credit). Built on payments (Pix) and credit/lending platforms: edge services, BFFs for admin & mobile, DocuSign contracts, feature flags.
 - **Delivery — third-party integrations** — built and maintained integrations with major Brazilian platforms (**iFood**, **Raia Drogasil**, and other large retailers/marketplaces), handling high-volume order and fulfillment flows.
 - **OpenDelivery / ABRASEL** — contributed to bringing Mottu into the [Open Delivery standard](https://aderentes.opendelivery.com.br/companies/66a42751ae83404ec90044d8) as a logistics-operator integration platform.
 - **Last-mile pilot with AliExpress** — led/piloted a cross-border last-mile delivery integration.
 
-**Teceo**
+**Teceo** (previous)
 
 - B2B "market network" platform for fashion & lifestyle, connecting brands, sales reps and multi-brand retailers.
 - Worked from internal integrations through to building the self-service structure that let brands integrate autonomously.
